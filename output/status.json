@@ -1,12 +1,12 @@
 {
-    "total_domains": 6041005,
+    "total_domains": 5996080,
     "categories": {
-        "ads_tracking": 63968,
+        "ads_tracking": 64756,
         "social": 715,
         "vpn_proxy": 6039,
-        "sex": 4946343,
+        "sex": 4900501,
         "gambling": 95167,
         "violence": 266
     },
-    "last_update": "2026-11-30T03:59:55.637947"
+    "last_update": "2026-12-07T04:04:15.247254"
 }
